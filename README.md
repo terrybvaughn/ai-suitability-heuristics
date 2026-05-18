@@ -8,7 +8,7 @@ Most companies moving fast to implement AI lack a consistent way to assess wheth
 
 This is a problem-first approach. It sits upstream of implementation decisions like architecture, tooling or model selection. The goal is to identify task patterns that suggest AI is likely to provide the best solution.
 
-## What This Framework Is
+## About This Framework
 
 A set of eight heuristics that describe observable characteristics of work. The heuristics are role-agnostic. They apply regardless of what kind of work you do. Each heuristic captures a pattern in the task itself, not in how you might solve it.
 
@@ -46,7 +46,7 @@ The exchange of information through conversation rather than through structured 
 **[Personalization](heuristics/interaction/personalization.md)**
 Output becomes more valuable when it reflects the specific context, history or role of the person receiving it.
 
-## How to Use This
+## How to Use This Framework
 
 Before you decide on a solution, understand the task to be done. Use these heuristics to identify the task patterns that are good candidates for AI.
 
