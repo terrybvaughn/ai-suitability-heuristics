@@ -18,32 +18,32 @@ The more heuristics a task exhibits, the stronger its case for AI.
 
 ### Cognition
 
-**[Interpretation](heuristics/cognition/interpretation.md)**
+**[Interpretation](heuristics/cognition/interpretation.md)**:
 The volume or messiness of information makes it impractical to process manually, or the person lacks the domain knowledge or analytical skills to extract meaningful insights.
 
-**[Anomaly Detection](heuristics/cognition/anomaly-detection.md)**
+**[Anomaly Detection](heuristics/cognition/anomaly-detection.md)**:
 The task requires constant vigilance to catch deviations from expected patterns, but things go wrong in the gaps between human attention or through lapses in perception.
 
-**[Decision-Making](heuristics/cognition/decision-making.md)**
+**[Decision-Making](heuristics/cognition/decision-making.md)**:
 Judgment calls require applying domain expertise to reason through the specific situation, draw inferences or evaluate trade-offs. The person either lacks that expertise or lacks the time or resources to make the decision.
 
 ### Execution
 
-**[Automating Repetitive Work](heuristics/execution/automating-repetitive-work.md)**
+**[Automating Repetitive Work](heuristics/execution/automating-repetitive-work.md)**:
 A well-defined task that gets done frequently, and the cost is human time rather than judgment.
 
-**[Composition](heuristics/execution/composition.md)**
+**[Composition](heuristics/execution/composition.md)**:
 The task produces text-based output: natural language, programming code, markup languages or structured data formats. The person either lacks the time or subject matter knowledge to create the composition.
 
-**[Visual Asset Generation](heuristics/execution/visual-asset-generation.md)**
+**[Visual Asset Generation](heuristics/execution/visual-asset-generation.md)**:
 Visual assets for communication or entertainment take time, skills and tools to produce.
 
 ### Interaction
 
-**[Natural Language Dialog](heuristics/interaction/natural-language-dialog.md)**
+**[Natural Language Dialog](heuristics/interaction/natural-language-dialog.md)**:
 The exchange of information through conversation rather than through structured input, where natural language interaction is more efficient than forms or structured data entry.
 
-**[Personalization](heuristics/interaction/personalization.md)**
+**[Personalization](heuristics/interaction/personalization.md)**:
 Output becomes more valuable when it reflects the specific context, history or role of the person receiving it.
 
 ## How to Use This Framework
